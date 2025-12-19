@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DGA Domain Classifier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Domain Classifier</h1>
+        <p>Check if a domain is human-made or machine-generated (DGA).</p>
+        
+        <div class="input-group">
+            <input type="text" id="urlInput" placeholder="Enter domain (e.g., google.com)">
+            <button onclick="checkDomain()">Analyze</button>
+        </div>
+
+        <div id="resultContainer" class="hidden">
+            <div id="resultBox">
+                <span id="label"></span>
+                <p>Confidence: <span id="confidence"></span>%</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

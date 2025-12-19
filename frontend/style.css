@@ -1,0 +1,85 @@
+:root {
+    --bg-color: #0f172a;      /* Deep Slate */
+    --card-bg: #1e293b;      /* Slate Blue */
+    --text-primary: #f8fafc; /* Near White */
+    --text-secondary: #94a3b8; /* Muted Slate */
+    --accent: #3b82f6;       /* Bright Blue */
+    --accent-hover: #2563eb;
+    --success: #10b981;      /* Emerald */
+    --error: #ef4444;        /* Rose Red */
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, system-ui, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: var(--card-bg);
+    padding: 3rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 480px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+h1 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+p { color: var(--text-secondary); margin-bottom: 2rem; font-size: 0.95rem; }
+
+.input-group {
+    display: flex;
+    gap: 12px;
+    background: rgba(15, 23, 42, 0.5);
+    padding: 6px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 10px;
+    outline: none;
+    font-size: 1rem;
+}
+
+input::placeholder { color: #475569; }
+
+button {
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover { background-color: var(--accent-hover); transform: translateY(-1px); }
+button:disabled { background-color: #334155; cursor: not-allowed; }
+
+#resultBox {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border-radius: 12px;
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* Prediction Colors */
+.dga { background: rgba(239, 68, 68, 0.15); border: 1px solid var(--error); color: #fda4af; }
+.legit { background: rgba(16, 185, 129, 0.15); border: 1px solid var(--success); color: #6ee7b7; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
